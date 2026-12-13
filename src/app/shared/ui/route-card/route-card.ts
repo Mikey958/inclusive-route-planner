@@ -1,10 +1,11 @@
 import { Component, computed, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { RussianPluralPipe } from '../../pipes/russian-plural.pipe';
 
 @Component({
   selector: 'app-route-card',
   host: { class: 'route-card', role: 'article' },
-  imports: [RussianPluralPipe],
+  imports: [RouterLink, RussianPluralPipe],
   templateUrl: './route-card.html',
   styleUrl: './route-card.scss',
 })

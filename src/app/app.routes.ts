@@ -14,6 +14,12 @@ export const routes: Routes = [
     title: 'Каталог маршрутов',
   },
   {
+    path: 'route',
+    pathMatch: 'full',
+    loadComponent: () => import('./pages/route/route').then((m) => m.RoutePage),
+    title: 'Исторический пеший маршрут',
+  },
+  {
     path: 'create',
     pathMatch: 'full',
     loadComponent: () => import('./pages/create/create').then((m) => m.CreatePage),

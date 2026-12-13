@@ -10,7 +10,30 @@
     <a class="header__link">Избранное</a>
   </nav>
 
-  <button class="header__login header__login--desktop" type="button">Войти</button>
+  <button class="header__contrast header__contrast--desktop" type="button">
+    <svg class="header__contrast-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M3 12s3.2-6 9-6 9 6 9 6-3.2 6-9 6-9-6-9-6Z"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+      <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.7" />
+    </svg>
+    <span>Контраст</span>
+  </button>
+
+  <button class="header__login header__login--desktop" type="button">
+    <svg class="header__login-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6" />
+      <path
+        d="M5.5 19a6.5 6.5 0 0 1 13 0"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+      />
+    </svg>
+    <span>Войти</span>
+  </button>
 
   <button
     class="header__menu-toggle"
@@ -30,7 +53,18 @@
         <a class="header__link header__link--mobile" routerLink="/create"> Создать маршрут </a>
         <a class="header__link header__link--mobile"> Избранное </a>
       </nav>
-      <button class="header__login header__login--mobile" type="button">Войти</button>
+      <button class="header__login header__login--mobile" type="button">
+        <svg class="header__login-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6" />
+          <path
+            d="M5.5 19a6.5 6.5 0 0 1 13 0"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          />
+        </svg>
+        <span>Войти</span>
+      </button>
     </div>
   }
 </header>

@@ -51,9 +51,37 @@
     color: var(--color-brand);
   }
 
+  &__contrast {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-header-brand);
+    cursor: pointer;
+    @include type.medium(16px, 1.25);
+    white-space: nowrap;
+  }
+
+  &__contrast-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+  }
+
+  &__contrast:hover {
+    color: var(--color-brand);
+  }
+
   &__login {
+    display: inline-flex;
     min-width: 152px;
     min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     padding: 0 28px;
     border: 1px solid var(--color-border-control);
     border-radius: var(--radius-pill);
@@ -61,6 +89,13 @@
     color: var(--color-text-primary);
     cursor: pointer;
     @include type.medium(20px, 1);
+  }
+
+  &__login-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 auto;
   }
 
   &__login:hover {
@@ -76,6 +111,7 @@
 
   &__brand:focus-visible,
   &__link:focus-visible,
+  &__contrast:focus-visible,
   &__login:focus-visible,
   &__menu-toggle:focus-visible {
     outline: 3px solid var(--color-focus);
@@ -88,6 +124,7 @@
     }
 
     &__navigation--desktop,
+    &__contrast--desktop,
     &__login--desktop {
       display: none;
     }

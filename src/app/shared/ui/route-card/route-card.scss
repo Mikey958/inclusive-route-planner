@@ -3,6 +3,19 @@
 .route-card {
   display: block;
 
+  &__link {
+    display: block;
+    border-radius: var(--radius-card);
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  &__link:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
+  }
+
   &__layout {
     display: grid;
     min-height: 348px;
